@@ -5,7 +5,7 @@ Landing page for an independent consulting business. Plain static HTML and CSS: 
 ## Files
 
 - `index.html`: page content
-- `styles.css`: styles (colours and fonts are CSS variables at the top)
+- `styles.css`: dark theme styles (colours and fonts are CSS variables at the top)
 - `vercel.json`: Vercel config (static output, clean URLs, basic security headers)
 
 ## Deploy on Vercel
