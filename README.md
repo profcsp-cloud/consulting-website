@@ -24,4 +24,4 @@ npx serve .
 
 ## Before going live
 
-Replace the bracketed placeholders in `index.html`: business name, service descriptions, testimonial and attribution, and contact details (including the `mailto:` address). Update the Privacy and Terms links once those pages exist.
+Replace the bracketed placeholders in `index.html`: service descriptions, testimonial and attribution, and contact details (including the `mailto:` address). Update the Privacy and Terms links once those pages exist.
